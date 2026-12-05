@@ -1,5 +1,5 @@
 // เพิ่มเลขเวอร์ชันทุกครั้งที่แก้ไขไฟล์เนื้อหา เพื่อบังคับให้ผู้ใช้ได้แคชชุดใหม่
-const CACHE_NAME = 'sarup-tuabot-v57';
+const CACHE_NAME = 'sarup-tuabot-v59';
 
 const PRECACHE_URLS = [
   './',
@@ -7,11 +7,14 @@ const PRECACHE_URLS = [
   './รวมกฎหมายแรงงาน_dashboard.html',
   './สรุปตัวบท_ขาอาญา_dashboard.html',
   './สรุปตัวบท_ขาแพ่ง_dashboard.html',
+  './ตัวบท_ขาวิอาญา_dashboard.html',
+  './ตัวบท_ขาวิแพ่ง_dashboard.html',
   './ประมวลกฎหมายอาญา_dashboard.html',
   './ประมวลกฎหมายแพ่งและพาณิชย์_dashboard.html',
   './ประมวลกฎหมายวิธีพิจารณาความแพ่ง_dashboard.html',
   './ประมวลกฎหมายวิธีพิจารณาความอาญา_dashboard.html',
   './พระธรรมนูญศาลยุติธรรม_dashboard.html',
+  './พรบ_จัดตั้งศาลเยาวชนและครอบครัว_dashboard.html',
   './ประมวลรัษฎากร_dashboard.html',
   './พระราชบัญญัติล้มละลาย_dashboard.html',
   './มรรยาททนายความ_dashboard.html',
